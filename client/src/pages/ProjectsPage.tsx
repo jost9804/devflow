@@ -2,7 +2,7 @@ import { useState } from 'react'
 import { useQuery, useMutation, useQueryClient } from '@tanstack/react-query'
 import { Link } from 'react-router-dom'
 import {
-  Plus, Github, Layers, CheckSquare, ChevronRight,
+  Plus, GitBranch as Github, Layers, CheckSquare, ChevronRight,
   ExternalLink, GitCommit, X, Loader2, Trash2,
 } from 'lucide-react'
 import api from '@/lib/api'
@@ -11,7 +11,7 @@ import { Button } from '@/components/ui/button'
 import { Input } from '@/components/ui/input'
 import { Textarea } from '@/components/ui/textarea'
 import { Skeleton } from '@/components/ui/skeleton'
-import { TECH_COLORS, timeAgo, formatDate } from '@/lib/utils'
+import { timeAgo, formatDate } from '@/lib/utils'
 
 const COLOR_OPTIONS = [
   '#6366f1', '#8b5cf6', '#ec4899', '#ef4444',
